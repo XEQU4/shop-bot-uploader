@@ -2,6 +2,8 @@
 
 **English** | [Русский](README.ru.md)
 
+![shop-bot-uploader: products from an Excel table go to a Telegram shop bot](docs/preview.png)
+
 Fills a Telegram shop bot with products from an Excel table. Many shop bots only let you add products by hand, one question at a time. This tool signs in to your own Telegram account, which must be an administrator of the bot, and goes through that admin menu for you: category, subcategory, name, price, description, photo, and the link the buyer gets.
 
 - Checks the whole table first and lists every mistake with its row number.
